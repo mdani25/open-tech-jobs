@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-11-28 21:09 UTC - 16 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-11-29 08:59 UTC - 16 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -10,8 +10,8 @@ _Last updated: 2026-11-28 21:09 UTC - 16 open roles from 13 working company boar
 
 | Match | Company | Role | Location | Posted | Apply | JD |
 |---|---|---|---|---|---|---|
-|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 3d ago | [Apply](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) | [JD](jds/45b9e29052.md) |
-| ⭐ | Amazon | Data Scientist I 6M Intern | Chennai, Tamil Nadu, IND | 4d ago | [Apply](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | [JD](jds/36a7aff0df.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 4d ago | [Apply](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) | [JD](jds/45b9e29052.md) |
+| ⭐ | Amazon | Data Scientist I 6M Intern | Chennai, Tamil Nadu, IND | 5d ago | [Apply](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | [JD](jds/36a7aff0df.md) |
 
 _* = posting date not provided by the company, so this is the date the tracker first saw the job._
 
@@ -38,7 +38,7 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Databricks | OK | 889 | 0 | 0 | 0 |
 | Datadog | OK | 392 | 0 | 0 | 0 |
 | Twilio | OK | 114 | 0 | 0 | 0 |
-| Coinbase | OK | 256 | 0 | 0 | 0 |
+| Coinbase | OK | 257 | 0 | 0 | 0 |
 | Palantir | OK | 305 | 0 | 0 | 0 |
 | Spotify | OK | 98 | 0 | 0 | 0 |
 | OpenAI | OK | 876 | 0 | 0 | 0 |
