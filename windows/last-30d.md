@@ -1,14 +1,15 @@
-# Last 30 days (1 month) - 6 jobs
+# Last 30 days (1 month) - 7 jobs
 
 [Back to JOBS.md](../JOBS.md)
 
 | Match | Company | Role | Location | Posted | Apply | JD |
 |---|---|---|---|---|---|---|
-|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 4d ago | [Apply](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) | [JD](../jds/45b9e29052.md) |
-| ⭐ | Amazon | Data Scientist I 6M Intern | Chennai, Tamil Nadu, IND | 5d ago | [Apply](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | [JD](../jds/36a7aff0df.md) |
-| ⭐ | Amazon | Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics | Chennai, Tamil Nadu, IND | 12d ago | [Apply](https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics) | [JD](../jds/ed2f77fe67.md) |
-|  | Amazon | DSC Associate, Prime Video Sports | Chennai, Tamil Nadu, IND | 12d ago | [Apply](https://www.amazon.jobs/en/jobs/10598698/dsc-associate-prime-video-sports) | [JD](../jds/f6a8522ee6.md) |
-|  | Amazon | Associate, Quality Services, Device Tech support | Chennai, Tamil Nadu, IND | 18d ago | [Apply](https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support) | [JD](../jds/0d341d6bf5.md) |
-|  | Amazon | DSC Associate, Prime Video Sports | Chennai, Tamil Nadu, IND | 19d ago | [Apply](https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports) | [JD](../jds/dfeceb71e2.md) |
+|  | Amazon | Digital Content Associate - German, Amazon Music | Chennai, Tamil Nadu, IND | 10h ago | [Apply](https://www.amazon.jobs/en/jobs/10608166/digital-content-associate-german-amazon-music) | [JD](../jds/b80e4f86fa.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 5d ago | [Apply](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) | [JD](../jds/45b9e29052.md) |
+| ⭐ | Amazon | Data Scientist I 6M Intern | Chennai, Tamil Nadu, IND | 6d ago | [Apply](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | [JD](../jds/36a7aff0df.md) |
+| ⭐ | Amazon | Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics | Chennai, Tamil Nadu, IND | 13d ago | [Apply](https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics) | [JD](../jds/ed2f77fe67.md) |
+|  | Amazon | DSC Associate, Prime Video Sports | Chennai, Tamil Nadu, IND | 13d ago | [Apply](https://www.amazon.jobs/en/jobs/10598698/dsc-associate-prime-video-sports) | [JD](../jds/f6a8522ee6.md) |
+|  | Amazon | Associate, Quality Services, Device Tech support | Chennai, Tamil Nadu, IND | 19d ago | [Apply](https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support) | [JD](../jds/0d341d6bf5.md) |
+|  | Amazon | DSC Associate, Prime Video Sports | Chennai, Tamil Nadu, IND | 20d ago | [Apply](https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports) | [JD](../jds/dfeceb71e2.md) |
 
 _* = posting date not provided by the company, so this is the date the tracker first saw the job._

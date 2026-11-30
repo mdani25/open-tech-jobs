@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-29T21:24:19.952274+00:00",
- "count": 16,
+ "updated": "2026-11-30T10:08:49.668850+00:00",
+ "count": 17,
  "jobs": [
+  {
+   "title": "Digital Content Associate - German, Amazon Music",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10608166/digital-content-associate-german-amazon-music",
+   "posted": "2026-11-30T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [
+    "sql"
+   ],
+   "match": 1,
+   "first_seen": "2026-11-30T10:08:49.668850+00:00",
+   "posted_exact": true,
+   "jd_file": "b80e4f86fa.md",
+   "summary": "Responsibilities: - The primary responsibility of the role is to perform quality checks on English & German language digital content while listening to and to identify errors as well as validating errors reported by various systems and customers. - Individual should have passion for listening to..."
+  },
   {
    "title": "Associate, Quality Services",
    "location": "Chennai, Tamil Nadu, IND",
