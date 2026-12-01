@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-30T10:08:49.668850+00:00",
- "count": 17,
+ "updated": "2026-12-01T04:01:33.906590+00:00",
+ "count": 21,
  "jobs": [
+  {
+   "title": "Software Development Engineer II",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii",
+   "posted": "2026-11-30T00:00:00+00:00",
+   "company": "Amazon",
+   "years": 2,
+   "matched": [
+    "full stack"
+   ],
+   "match": 1,
+   "first_seen": "2026-12-01T04:01:33.906590+00:00",
+   "posted_exact": true,
+   "jd_file": "52db0da49a.md",
+   "summary": "Are you an innovative and accomplished professional seeking for a role with a significant impact and growth? Amazon is looking for a dynamic Software Development Engineer to join our core team in the Books org with a focus on AbeBooks automation and modernization initiatives. In this role, you will..."
+  },
   {
    "title": "Digital Content Associate - German, Amazon Music",
    "location": "Chennai, Tamil Nadu, IND",
@@ -17,6 +33,48 @@
    "posted_exact": true,
    "jd_file": "b80e4f86fa.md",
    "summary": "Responsibilities: - The primary responsibility of the role is to perform quality checks on English & German language digital content while listening to and to identify errors as well as validating errors reported by various systems and customers. - Individual should have passion for listening to..."
+  },
+  {
+   "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility",
+   "posted": "2026-11-30T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-01T04:01:33.906590+00:00",
+   "posted_exact": true,
+   "jd_file": "e3bfda6f5f.md",
+   "summary": "If you enjoy working in a fast-paced environment, making a tangible difference in the lives of your customers, and ensuring the best accessibility customer experience on all Amazon Devices through innovative testing mechanisms, this might just be the role for you. Key job responsibilities 1. Follow..."
+  },
+  {
+   "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10608198/testing-associate-accessibility-trust-privacy-accessibility-accessibility",
+   "posted": "2026-11-30T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-01T04:01:33.906590+00:00",
+   "posted_exact": true,
+   "jd_file": "b09fe62b74.md",
+   "summary": "If you enjoy working in a fast-paced environment, making a tangible difference in the lives of your customers, and ensuring the best accessibility customer experience on all Amazon Devices through innovative testing mechanisms, this might just be the role for you. Key job responsibilities 1. Follow..."
+  },
+  {
+   "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10608201/testing-associate-accessibility-trust-privacy-accessibility-accessibility",
+   "posted": "2026-11-30T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-01T04:01:33.906590+00:00",
+   "posted_exact": true,
+   "jd_file": "0a15809420.md",
+   "summary": "If you enjoy working in a fast-paced environment, making a tangible difference in the lives of your customers, and ensuring the best accessibility customer experience on all Amazon Devices through innovative testing mechanisms, this might just be the role for you. Key job responsibilities 1. Follow..."
   },
   {
    "title": "Associate, Quality Services",
