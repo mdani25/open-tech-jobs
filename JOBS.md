@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-05 09:26 UTC - 21 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-05 21:23 UTC - 21 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -46,7 +46,7 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Cloudflare | OK | 539 | 0 | 0 | 0 |
 | Databricks | OK | 847 | 0 | 0 | 0 |
 | Datadog | OK | 392 | 0 | 0 | 0 |
-| Twilio | OK | 102 | 0 | 0 | 0 |
+| Twilio | OK | 103 | 0 | 0 | 0 |
 | Coinbase | OK | 259 | 0 | 0 | 0 |
 | Palantir | OK | 302 | 0 | 0 | 0 |
 | Spotify | OK | 110 | 0 | 0 | 0 |
