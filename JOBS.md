@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-06 09:07 UTC - 21 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-06 21:25 UTC - 21 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -28,7 +28,7 @@ _* = posting date not provided by the company, so this is the date the tracker f
 
 | Company | Status | Fetched | In Chennai | Passed title/seniority | Final |
 |---|---|---|---|---|---|
-| Amazon | OK | 304 | 26 | 21 | 21 |
+| Amazon | OK | 304 | 25 | 21 | 21 |
 | Walmart Global Tech | FAILED: failed: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs | 0 | 0 | 0 | 0 |
 | Dell | FAILED: failed: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs | 0 | 0 | 0 | 0 |
 | Standard Chartered | FAILED: failed: https://sc.wd3.myworkdayjobs.com/wday/cxs/sc/External_Career_Site/jobs | 0 | 0 | 0 | 0 |
@@ -43,8 +43,8 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Razorpay | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Postman | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Stripe | OK | 750 | 0 | 0 | 0 |
-| Cloudflare | OK | 539 | 0 | 0 | 0 |
-| Databricks | OK | 846 | 0 | 0 | 0 |
+| Cloudflare | OK | 540 | 0 | 0 | 0 |
+| Databricks | OK | 845 | 0 | 0 | 0 |
 | Datadog | OK | 392 | 0 | 0 | 0 |
 | Twilio | OK | 103 | 0 | 0 | 0 |
 | Coinbase | OK | 259 | 0 | 0 | 0 |
