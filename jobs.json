@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T06:42:29.489384+00:00",
- "count": 21,
+ "updated": "2026-12-12T06:39:30.122265+00:00",
+ "count": 23,
  "jobs": [
   {
    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility",
@@ -205,6 +205,34 @@
    "posted_exact": true,
    "jd_file": "ed2f77fe67.md",
    "summary": "The Data Services team within PDNA (Partner Data And Analytics) builds and operates the Agentic Data Platform that powers Amazon's Selling Partner analytics infrastructure. We serve 900K+ Selling Partners and 30K+ Amazonians through 4,000+ standardized metrics, real-time streaming pipelines..."
+  },
+  {
+   "title": "Device Associate, MMPT",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607022/device-associate-mmpt",
+   "posted": "2026-11-17T00:00:00+00:00",
+   "company": "Amazon",
+   "years": 1,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-12T06:39:30.122265+00:00",
+   "posted_exact": true,
+   "jd_file": "7fe52351d4.md",
+   "summary": "Device Associates at Amazon perform manual black box testing on advanced applications and products from an end-user perspective. Their core focus is accurately executing test cases, meeting deadlines, and reporting results precisely.They execute test cases for software builds on desktop and mobile..."
+  },
+  {
+   "title": "ML Data Associate-I (Fixed Term Contract), FAI KFE - Leafrog",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10583634/ml-data-associate-i-fixed-term-contract-fai-kfe-leafrog",
+   "posted": "2026-11-02T00:00:00+00:00",
+   "company": "Amazon",
+   "years": 2,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-12T06:39:30.122265+00:00",
+   "posted_exact": true,
+   "jd_file": "1659af2cfb.md",
+   "summary": "• Work on defined set of instructions to collect ground truth data for the product development. • Perform execution and report results accurately. • Understand procedures and guidelines for new tasks / releases • Perform repetitive exercises based on the dynamic instructions without compromising on..."
   },
   {
    "title": "Software Development Engineer, Alexa Connections",
