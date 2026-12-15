@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T04:29:29.485719+00:00",
- "count": 23,
+ "updated": "2026-12-15T10:55:01.265828+00:00",
+ "count": 21,
  "jobs": [
   {
    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility",
@@ -221,20 +221,6 @@
    "summary": "Device Associates at Amazon perform manual black box testing on advanced applications and products from an end-user perspective. Their core focus is accurately executing test cases, meeting deadlines, and reporting results precisely.They execute test cases for software builds on desktop and mobile..."
   },
   {
-   "title": "ML Data Associate-I (Fixed Term Contract), FAI KFE - Leafrog",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10583634/ml-data-associate-i-fixed-term-contract-fai-kfe-leafrog",
-   "posted": "2026-11-02T00:00:00+00:00",
-   "company": "Amazon",
-   "years": 2,
-   "matched": [],
-   "match": 0,
-   "first_seen": "2026-12-12T06:39:30.122265+00:00",
-   "posted_exact": true,
-   "jd_file": "1659af2cfb.md",
-   "summary": "• Work on defined set of instructions to collect ground truth data for the product development. • Perform execution and report results accurately. • Understand procedures and guidelines for new tasks / releases • Perform repetitive exercises based on the dynamic instructions without compromising on..."
-  },
-  {
    "title": "Software Development Engineer, Alexa Connections",
    "location": "Chennai, Tamil Nadu, IND",
    "url": "https://www.amazon.jobs/en/jobs/10592055/software-development-engineer-alexa-connections",
@@ -307,23 +293,6 @@
    "posted_exact": true,
    "jd_file": "a476f6fdc0.md",
    "summary": "We are looking for a seasoned senior developer to design/build massive scale, distributed computing solutions. You will be responsible for driving the team’s technical direction, strategizing and shaping our long-term vision and architecture. You will own major deliverables end-to-end, drive..."
-  },
-  {
-   "title": "Application Engineer, AWS Quick",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10401953/application-engineer-aws-quick",
-   "posted": "2026-04-23T00:00:00+00:00",
-   "company": "Amazon",
-   "years": 2,
-   "matched": [
-    "python",
-    "sql"
-   ],
-   "match": 2,
-   "first_seen": "2026-10-18T16:28:59.560528+00:00",
-   "posted_exact": true,
-   "jd_file": "246cf3b59f.md",
-   "summary": "We are seeking a highly technical Application Engineer with strong expertise in automation to design, evaluate, and implement scalable automation solutions across enterprise systems. * Among other tasks, this role is responsible for creating, reviewing, and validating Process Design Documents..."
   },
   {
    "title": "Software Development Engineer, Amazon Books",
