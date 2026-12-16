@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-15T10:55:01.265828+00:00",
- "count": 21,
+ "updated": "2026-12-16T06:42:50.661572+00:00",
+ "count": 22,
  "jobs": [
+  {
+   "title": "Device Associate, Alexa AI, Alexa ADE DA team",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team",
+   "posted": "2026-12-16T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-16T06:42:50.661572+00:00",
+   "posted_exact": true,
+   "jd_file": "44919f9690.md",
+   "summary": "A Device Associate’s primary responsibility is to execute test case instructions and report discrepancies. A DA is also responsible for successful and on time delivery of results. Role & Responsibility • Execute test cases prepared for testing Software builds on the Alexa platform, Kindle platform..."
+  },
+  {
+   "title": "Associate, Quality Services, Alexa Identity",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630627/associate-quality-services-alexa-identity",
+   "posted": "2026-12-16T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-16T06:42:50.661572+00:00",
+   "posted_exact": true,
+   "jd_file": "9a21ce74d4.md",
+   "summary": "Quality Services (QS) organization provides testing support for Devices, Retail and AWS products. The primary objective of QS organization is to provide manual testing support. An Associate, Quality Services performs manual test execution of documented task instructions. They produce accurate test..."
+  },
+  {
+   "title": "Associate, Quality Services, Alexa Voice Services",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630625/associate-quality-services-alexa-voice-services",
+   "posted": "2026-12-16T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-16T06:42:50.661572+00:00",
+   "posted_exact": true,
+   "jd_file": "c9ef3ed12e.md",
+   "summary": "Amazon is looking for a talented, smart, and entrepreneurial Vendor Manager to lead a retail product category in Hardlines. This role is an ideal start to a dynamic career path at Amazon for an ambitious candidate who is eager to drive a business. As a Vendor Manager, you will have accountability..."
+  },
   {
    "title": "Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility",
    "location": "Chennai, Tamil Nadu, IND",
@@ -71,34 +113,6 @@
    "posted_exact": true,
    "jd_file": "2c91177571.md",
    "summary": "The Quality Services (QS) organization provides testing support for Devices, Retail, and AWS products. The primary objective of the QS organization is to provide manual testing support. As an Associate, Quality Services, you will perform manual test execution of documented task instructions,..."
-  },
-  {
-   "title": "Digital Supply Chain Associate, PV Sports and Linear Tech",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10607696/digital-supply-chain-associate-pv-sports-and-linear-tech",
-   "posted": "2026-12-01T00:00:00+00:00",
-   "company": "Amazon",
-   "years": null,
-   "matched": [],
-   "match": 0,
-   "first_seen": "2026-12-02T11:54:17.643103+00:00",
-   "posted_exact": true,
-   "jd_file": "70054ea2e5.md",
-   "summary": "Are you interested in shaping the future of live sports broadcasting? Do you want to set high standards on how Amazon customers are watching live sports? If so, you might be the right person for the ML Data Associate role on the Prime Video Live Events team, which brings new sports leagues and..."
-  },
-  {
-   "title": "Digital Supply Chain Associate, PV Sports and Linear Tech",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10598423/digital-supply-chain-associate-pv-sports-and-linear-tech",
-   "posted": "2026-12-01T00:00:00+00:00",
-   "company": "Amazon",
-   "years": null,
-   "matched": [],
-   "match": 0,
-   "first_seen": "2026-12-02T11:54:17.643103+00:00",
-   "posted_exact": true,
-   "jd_file": "5203e7dd96.md",
-   "summary": "Are you interested in shaping the future of live sports broadcasting? Do you want to set high standards on how Amazon customers are watching live sports? If so, you might be the right person for the ML Data Associate role on the Prime Video Live Events team, which brings new sports leagues and..."
   },
   {
    "title": "Software Development Engineer II",
