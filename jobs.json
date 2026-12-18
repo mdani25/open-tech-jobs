@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T18:32:48.021046+00:00",
- "count": 34,
+ "updated": "2026-12-18T06:54:00.465095+00:00",
+ "count": 36,
  "jobs": [
+  {
+   "title": "Software Development Engineer II, Alexa Excellence",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence",
+   "posted": "2026-12-17T00:00:00+00:00",
+   "company": "Amazon",
+   "years": 2,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-18T06:54:00.465095+00:00",
+   "posted_exact": true,
+   "jd_file": "7477a9100d.md",
+   "summary": "Are you passionate about building infrastructure that powers AI at scale? Do you want to work on systems that serve millions of Alexa customers every day? The Alexa LLM Inference, Capacity, & Efficiency (ALICE) team is looking for Software Development Engineers to join our new India team and help..."
+  },
+  {
+   "title": "Software Development Engineer II, Alexa Excellence",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10632562/software-development-engineer-ii-alexa-excellence",
+   "posted": "2026-12-17T00:00:00+00:00",
+   "company": "Amazon",
+   "years": 2,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-18T06:54:00.465095+00:00",
+   "posted_exact": true,
+   "jd_file": "f0752b1419.md",
+   "summary": "Do you want to shape the future of how Alexa enabled devices connect with Alexa Cloud? Do you want to be part of a team that builds services used by millions of customers? If you said yes to any or all of those, come join the Alexa Connected Devices! We are looking for a passionate engineer to work..."
+  },
   {
    "title": "Device Associate, Alexa AI, Alexa ADE DA team",
    "location": "Chennai, Tamil Nadu, IND",
