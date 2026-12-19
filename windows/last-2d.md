@@ -1,10 +1,7 @@
-# Last 2 days - 2 jobs
+# Last 2 days - 0 jobs
 
 [Back to JOBS.md](../JOBS.md)
 
-| Match | Company | Role | Location | Posted | Apply | JD |
-|---|---|---|---|---|---|---|
-|  | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, IND | 1d ago | [Apply](https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence) | [JD](../jds/7477a9100d.md) |
-|  | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, IND | 1d ago | [Apply](https://www.amazon.jobs/en/jobs/10632562/software-development-engineer-ii-alexa-excellence) | [JD](../jds/f0752b1419.md) |
+_No jobs in this window._
 
 _* = posting date not provided by the company, so this is the date the tracker first saw the job._
