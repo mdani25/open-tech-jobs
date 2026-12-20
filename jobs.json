@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T17:45:05.785000+00:00",
- "count": 26,
+ "updated": "2026-12-20T06:48:06.058166+00:00",
+ "count": 27,
  "jobs": [
   {
    "title": "Software Development Engineer II, Alexa Excellence",
@@ -289,6 +289,20 @@
    "posted_exact": true,
    "jd_file": "ed2f77fe67.md",
    "summary": "The Data Services team within PDNA (Partner Data And Analytics) builds and operates the Agentic Data Platform that powers Amazon's Selling Partner analytics infrastructure. We serve 900K+ Selling Partners and 30K+ Amazonians through 4,000+ standardized metrics, real-time streaming pipelines..."
+  },
+  {
+   "title": "Device Associate, MMPT",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607022/device-associate-mmpt",
+   "posted": "2026-11-17T00:00:00+00:00",
+   "company": "Amazon",
+   "years": 1,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-20T06:48:06.058166+00:00",
+   "posted_exact": true,
+   "jd_file": "7fe52351d4.md",
+   "summary": "Device Associates at Amazon perform manual black box testing on advanced applications and products from an end-user perspective. Their core focus is accurately executing test cases, meeting deadlines, and reporting results precisely.They execute test cases for software builds on desktop and mobile..."
   },
   {
    "title": "Software Development Engineer, Alexa Connections",
