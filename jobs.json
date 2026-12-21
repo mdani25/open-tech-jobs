@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T07:33:34.080166+00:00",
- "count": 26,
+ "updated": "2026-12-21T21:45:56.148812+00:00",
+ "count": 25,
  "jobs": [
   {
    "title": "Software Development Engineer II, Alexa Excellence",
@@ -271,24 +271,6 @@
    "posted_exact": true,
    "jd_file": "45b9e29052.md",
    "summary": "The Quality Services (QS) organization provides testing support for Devices, Retail, and AWS products. The primary objective of the QS organization is to provide manual testing support. As an Associate, Quality Services, you will perform manual test execution of documented task instructions,..."
-  },
-  {
-   "title": "Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics",
-   "posted": "2026-11-17T00:00:00+00:00",
-   "company": "Amazon",
-   "years": 3,
-   "matched": [
-    "react",
-    "python",
-    "java"
-   ],
-   "match": 3,
-   "first_seen": "2026-11-17T21:50:40.742366+00:00",
-   "posted_exact": true,
-   "jd_file": "ed2f77fe67.md",
-   "summary": "The Data Services team within PDNA (Partner Data And Analytics) builds and operates the Agentic Data Platform that powers Amazon's Selling Partner analytics infrastructure. We serve 900K+ Selling Partners and 30K+ Amazonians through 4,000+ standardized metrics, real-time streaming pipelines..."
   },
   {
    "title": "Device Associate, MMPT",

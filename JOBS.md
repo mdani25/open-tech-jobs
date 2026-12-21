@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-21 07:33 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-21 21:45 UTC - 25 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -25,12 +25,12 @@ _* = posting date not provided by the company, so this is the date the tracker f
 
 | Company | Status | Fetched | In Chennai | Passed title/seniority | Final |
 |---|---|---|---|---|---|
-| Amazon | OK | 300 | 31 | 27 | 26 |
+| Amazon | OK | 299 | 30 | 26 | 25 |
 | Walmart Global Tech | FAILED: failed: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs | 0 | 0 | 0 | 0 |
 | Dell | FAILED: failed: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs | 0 | 0 | 0 | 0 |
 | Standard Chartered | FAILED: failed: https://sc.wd3.myworkdayjobs.com/wday/cxs/sc/External_Career_Site/jobs | 0 | 0 | 0 | 0 |
 | Salesforce | OK | 0 | 0 | 0 | 0 |
-| Freshworks | OK | 116 | 15 | 0 | 0 |
+| Freshworks | OK | 114 | 15 | 0 | 0 |
 | Zeta | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Capillary Technologies | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Gramener | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
@@ -39,15 +39,15 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Agilisium | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Razorpay | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Postman | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
-| Stripe | OK | 738 | 0 | 0 | 0 |
-| Cloudflare | OK | 561 | 0 | 0 | 0 |
-| Databricks | OK | 745 | 0 | 0 | 0 |
-| Datadog | OK | 396 | 0 | 0 | 0 |
-| Twilio | OK | 103 | 0 | 0 | 0 |
-| Coinbase | OK | 221 | 0 | 0 | 0 |
+| Stripe | OK | 733 | 0 | 0 | 0 |
+| Cloudflare | OK | 556 | 0 | 0 | 0 |
+| Databricks | OK | 730 | 0 | 0 | 0 |
+| Datadog | OK | 392 | 0 | 0 | 0 |
+| Twilio | OK | 106 | 0 | 0 | 0 |
+| Coinbase | OK | 219 | 0 | 0 | 0 |
 | Palantir | OK | 315 | 0 | 0 | 0 |
 | Spotify | OK | 0 | 0 | 0 | 0 |
-| OpenAI | OK | 907 | 0 | 0 | 0 |
-| Notion | OK | 172 | 0 | 0 | 0 |
+| OpenAI | OK | 896 | 0 | 0 | 0 |
+| Notion | OK | 174 | 0 | 0 | 0 |
 
 </details>
