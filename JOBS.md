@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-23 07:32 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-23 19:39 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -10,7 +10,7 @@ _Last updated: 2026-12-23 07:32 UTC - 26 open roles from 13 working company boar
 
 | Match | Company | Role | Location | Posted | Apply | JD |
 |---|---|---|---|---|---|---|
-|  | Amazon | Quality Service Associate | Chennai, Tamil Nadu, IND | 7h ago | [Apply](https://www.amazon.jobs/en/jobs/10636316/quality-service-associate) | [JD](jds/3b631a0275.md) |
+|  | Amazon | Quality Service Associate | Chennai, Tamil Nadu, IND | 19h ago | [Apply](https://www.amazon.jobs/en/jobs/10636316/quality-service-associate) | [JD](jds/3b631a0275.md) |
 |  | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, IND | 6d ago | [Apply](https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence) | [JD](jds/7477a9100d.md) |
 |  | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, IND | 6d ago | [Apply](https://www.amazon.jobs/en/jobs/10632562/software-development-engineer-ii-alexa-excellence) | [JD](jds/f0752b1419.md) |
 
@@ -25,7 +25,7 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Dell | FAILED: failed: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs | 0 | 0 | 0 | 0 |
 | Standard Chartered | FAILED: failed: https://sc.wd3.myworkdayjobs.com/wday/cxs/sc/External_Career_Site/jobs | 0 | 0 | 0 | 0 |
 | Salesforce | OK | 0 | 0 | 0 | 0 |
-| Freshworks | OK | 113 | 15 | 0 | 0 |
+| Freshworks | OK | 116 | 15 | 0 | 0 |
 | Zeta | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Capillary Technologies | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Gramener | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
@@ -34,15 +34,15 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Agilisium | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Razorpay | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Postman | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
-| Stripe | OK | 727 | 0 | 0 | 0 |
-| Cloudflare | OK | 551 | 0 | 0 | 0 |
-| Databricks | OK | 728 | 0 | 0 | 0 |
-| Datadog | OK | 391 | 0 | 0 | 0 |
-| Twilio | OK | 109 | 0 | 0 | 0 |
-| Coinbase | OK | 220 | 0 | 0 | 0 |
+| Stripe | OK | 726 | 0 | 0 | 0 |
+| Cloudflare | OK | 544 | 0 | 0 | 0 |
+| Databricks | OK | 726 | 0 | 0 | 0 |
+| Datadog | OK | 380 | 0 | 0 | 0 |
+| Twilio | OK | 110 | 0 | 0 | 0 |
+| Coinbase | OK | 218 | 0 | 0 | 0 |
 | Palantir | OK | 315 | 0 | 0 | 0 |
 | Spotify | OK | 0 | 0 | 0 | 0 |
-| OpenAI | OK | 892 | 0 | 0 | 0 |
+| OpenAI | OK | 888 | 0 | 0 | 0 |
 | Notion | OK | 174 | 0 | 0 | 0 |
 
 </details>
