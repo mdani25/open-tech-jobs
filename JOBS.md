@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-24 07:38 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-24 19:36 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -18,7 +18,7 @@ _* = posting date not provided by the company, so this is the date the tracker f
 
 | Company | Status | Fetched | In Chennai | Passed title/seniority | Final |
 |---|---|---|---|---|---|
-| Amazon | OK | 306 | 31 | 27 | 26 |
+| Amazon | OK | 304 | 31 | 27 | 26 |
 | Walmart Global Tech | FAILED: failed: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs | 0 | 0 | 0 | 0 |
 | Dell | FAILED: failed: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs | 0 | 0 | 0 | 0 |
 | Standard Chartered | FAILED: failed: https://sc.wd3.myworkdayjobs.com/wday/cxs/sc/External_Career_Site/jobs | 0 | 0 | 0 | 0 |
@@ -32,15 +32,15 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Agilisium | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Razorpay | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Postman | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
-| Stripe | OK | 725 | 0 | 0 | 0 |
-| Cloudflare | OK | 544 | 0 | 0 | 0 |
-| Databricks | OK | 723 | 0 | 0 | 0 |
-| Datadog | OK | 379 | 0 | 0 | 0 |
-| Twilio | OK | 110 | 0 | 0 | 0 |
-| Coinbase | OK | 215 | 0 | 0 | 0 |
+| Stripe | OK | 724 | 0 | 0 | 0 |
+| Cloudflare | OK | 543 | 0 | 0 | 0 |
+| Databricks | OK | 720 | 0 | 0 | 0 |
+| Datadog | OK | 375 | 0 | 0 | 0 |
+| Twilio | OK | 111 | 0 | 0 | 0 |
+| Coinbase | OK | 214 | 0 | 0 | 0 |
 | Palantir | OK | 315 | 0 | 0 | 0 |
 | Spotify | OK | 0 | 0 | 0 | 0 |
-| OpenAI | OK | 885 | 0 | 0 | 0 |
+| OpenAI | OK | 877 | 0 | 0 | 0 |
 | Notion | OK | 174 | 0 | 0 | 0 |
 
 </details>
