@@ -1,16 +1,16 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-25 19:23 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-26 07:32 UTC - 26 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
-**Other time windows:** [Last 24 hours](windows/last-1d.md) (0) | [Last 2 days](windows/last-2d.md) (0) | [Last 3 days](windows/last-3d.md) (1) | [Last 7 days](windows/last-7d.md) (1) | [Last 14 days](windows/last-14d.md) (9) | [Last 30 days (1 month)](windows/last-30d.md) (19)
+**Other time windows:** [Last 24 hours](windows/last-1d.md) (0) | [Last 2 days](windows/last-2d.md) (0) | [Last 3 days](windows/last-3d.md) (0) | [Last 7 days](windows/last-7d.md) (1) | [Last 14 days](windows/last-14d.md) (9) | [Last 30 days (1 month)](windows/last-30d.md) (19)
 
 ## Last 7 days (1)
 
 | Match | Company | Role | Location | Posted | Apply | JD |
 |---|---|---|---|---|---|---|
-|  | Amazon | Quality Service Associate | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10636316/quality-service-associate) | [JD](jds/3b631a0275.md) |
+|  | Amazon | Quality Service Associate | Chennai, Tamil Nadu, IND | 3d ago | [Apply](https://www.amazon.jobs/en/jobs/10636316/quality-service-associate) | [JD](jds/3b631a0275.md) |
 
 _* = posting date not provided by the company, so this is the date the tracker first saw the job._
 
