@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-27 07:31 UTC - 25 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-27 18:32 UTC - 25 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -32,15 +32,15 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Agilisium | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Razorpay | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Postman | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
-| Stripe | OK | 721 | 0 | 0 | 0 |
-| Cloudflare | OK | 541 | 0 | 0 | 0 |
-| Databricks | OK | 717 | 0 | 0 | 0 |
+| Stripe | OK | 722 | 0 | 0 | 0 |
+| Cloudflare | OK | 540 | 0 | 0 | 0 |
+| Databricks | OK | 716 | 0 | 0 | 0 |
 | Datadog | OK | 375 | 0 | 0 | 0 |
 | Twilio | OK | 111 | 0 | 0 | 0 |
 | Coinbase | OK | 214 | 0 | 0 | 0 |
 | Palantir | OK | 315 | 0 | 0 | 0 |
 | Spotify | OK | 0 | 0 | 0 | 0 |
-| OpenAI | OK | 878 | 0 | 0 | 0 |
+| OpenAI | OK | 877 | 0 | 0 | 0 |
 | Notion | OK | 174 | 0 | 0 | 0 |
 
 </details>
