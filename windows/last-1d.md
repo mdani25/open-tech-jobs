@@ -1,7 +1,20 @@
-# Last 24 hours - 0 jobs
+# Last 24 hours - 12 jobs
 
 [Back to JOBS.md](../JOBS.md)
 
-_No jobs in this window._
+| Match | Company | Role | Location | Posted | Apply | JD |
+|---|---|---|---|---|---|---|
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637176/associate-quality-services) | [JD](../jds/8b7433f160.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637177/associate-quality-services) | [JD](../jds/dc7573c2c6.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637178/associate-quality-services) | [JD](../jds/4f228bfab0.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637179/associate-quality-services) | [JD](../jds/74ae0b4424.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637168/associate-quality-services) | [JD](../jds/0af5fc9f27.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637169/associate-quality-services) | [JD](../jds/91c836f292.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637170/associate-quality-services) | [JD](../jds/bb21a3a941.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637171/associate-quality-services) | [JD](../jds/24f3ecb10b.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637180/associate-quality-services) | [JD](../jds/ff8dfc4fa3.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637181/associate-quality-services) | [JD](../jds/997b81f4ad.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637182/associate-quality-services) | [JD](../jds/62f5189d1b.md) |
+|  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 23h ago | [Apply](https://www.amazon.jobs/en/jobs/10637183/associate-quality-services) | [JD](../jds/225cf9fd2b.md) |
 
 _* = posting date not provided by the company, so this is the date the tracker first saw the job._
