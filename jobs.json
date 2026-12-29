@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T08:36:52.275099+00:00",
- "count": 39,
+ "updated": "2026-12-29T20:54:01.477792+00:00",
+ "count": 40,
  "jobs": [
   {
    "title": "Associate, Quality Services",
@@ -57,6 +57,20 @@
    "posted_exact": true,
    "jd_file": "24819d8b24.md",
    "summary": "The Quality Services (QS) organization provides testing support for Devices, Retail, and AWS products. The primary objective of the QS organization is to provide manual testing support. As an Associate, Quality Services, you will perform manual test execution of documented task instructions,..."
+  },
+  {
+   "title": "Digital Content Associate, Kindle SGX Ops",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10638818/digital-content-associate-kindle-sgx-ops",
+   "posted": "2026-12-29T00:00:00+00:00",
+   "company": "Amazon",
+   "years": null,
+   "matched": [],
+   "match": 0,
+   "first_seen": "2026-12-29T20:54:01.477792+00:00",
+   "posted_exact": true,
+   "jd_file": "c74c6d7dc0.md",
+   "summary": "Analyze, quality check and edit digital content for eBook readers so that it converts accurately to digital format. Follow the conversion SOP to convert source files into the required format within SLA and support on-time publishing. Work with 3P vendors and internal/external stakeholders,..."
   },
   {
    "title": "Associate, Quality Services",
