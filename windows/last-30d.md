@@ -4,12 +4,12 @@
 
 | Match | Company | Role | Location | Posted | Apply | JD |
 |---|---|---|---|---|---|---|
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | [JD](../jds/82369a446e.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | [JD](../jds/7908c05c09.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | [JD](../jds/91c51c6c1e.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639795/visual-design-associate-gss-design-production) | [JD](../jds/85946c5acd.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639794/visual-design-associate-gss-design-production) | [JD](../jds/83508c3c83.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639803/visual-design-associate-gss-design-production) | [JD](../jds/a9edc365af.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | [JD](../jds/82369a446e.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | [JD](../jds/7908c05c09.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | [JD](../jds/91c51c6c1e.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639795/visual-design-associate-gss-design-production) | [JD](../jds/85946c5acd.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639794/visual-design-associate-gss-design-production) | [JD](../jds/83508c3c83.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639803/visual-design-associate-gss-design-production) | [JD](../jds/a9edc365af.md) |
 |  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10637172/associate-quality-services) | [JD](../jds/043c67dbfb.md) |
 |  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10637173/associate-quality-services) | [JD](../jds/665210eb67.md) |
 |  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10637174/associate-quality-services) | [JD](../jds/08d5058a90.md) |

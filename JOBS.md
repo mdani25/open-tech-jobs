@@ -1,6 +1,6 @@
 # Chennai Tech Jobs (Fresher to ~3 yrs)
 
-_Last updated: 2026-12-31 08:13 UTC - 46 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
+_Last updated: 2026-12-31 20:37 UTC - 46 open roles from 13 working company boards. ⭐ = matches your resume skills. Click **JD** for the job description._
 
 **Not on this list?** TCS, Zoho, Infosys, Wipro etc. have no public feed. Use the [quick search links and career pages](SEARCH.md).
 
@@ -10,12 +10,12 @@ _Last updated: 2026-12-31 08:13 UTC - 46 open roles from 13 working company boar
 
 | Match | Company | Role | Location | Posted | Apply | JD |
 |---|---|---|---|---|---|---|
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | [JD](jds/82369a446e.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | [JD](jds/7908c05c09.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | [JD](jds/91c51c6c1e.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639795/visual-design-associate-gss-design-production) | [JD](jds/85946c5acd.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639794/visual-design-associate-gss-design-production) | [JD](jds/83508c3c83.md) |
-|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 8h ago | [Apply](https://www.amazon.jobs/en/jobs/10639803/visual-design-associate-gss-design-production) | [JD](jds/a9edc365af.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639791/visual-design-associate-gss-design-production) | [JD](jds/82369a446e.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639793/visual-design-associate-gss-design-production) | [JD](jds/7908c05c09.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639792/visual-design-associate-gss-design-production) | [JD](jds/91c51c6c1e.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639795/visual-design-associate-gss-design-production) | [JD](jds/85946c5acd.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639794/visual-design-associate-gss-design-production) | [JD](jds/83508c3c83.md) |
+|  | Amazon | Visual Design Associate, GSS - Design Production | Chennai, Tamil Nadu, IND | 20h ago | [Apply](https://www.amazon.jobs/en/jobs/10639803/visual-design-associate-gss-design-production) | [JD](jds/a9edc365af.md) |
 |  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10637172/associate-quality-services) | [JD](jds/043c67dbfb.md) |
 |  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10637173/associate-quality-services) | [JD](jds/665210eb67.md) |
 |  | Amazon | Associate, Quality Services | Chennai, Tamil Nadu, IND | 2d ago | [Apply](https://www.amazon.jobs/en/jobs/10637174/associate-quality-services) | [JD](jds/08d5058a90.md) |
@@ -40,7 +40,7 @@ _* = posting date not provided by the company, so this is the date the tracker f
 
 | Company | Status | Fetched | In Chennai | Passed title/seniority | Final |
 |---|---|---|---|---|---|
-| Amazon | OK | 296 | 49 | 47 | 46 |
+| Amazon | OK | 294 | 49 | 47 | 46 |
 | Walmart Global Tech | FAILED: failed: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs | 0 | 0 | 0 | 0 |
 | Dell | FAILED: failed: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs | 0 | 0 | 0 | 0 |
 | Standard Chartered | FAILED: failed: https://sc.wd3.myworkdayjobs.com/wday/cxs/sc/External_Career_Site/jobs | 0 | 0 | 0 | 0 |
@@ -55,8 +55,8 @@ _* = posting date not provided by the company, so this is the date the tracker f
 | Razorpay | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Postman | FAILED: HTTP Error 404: Not Found | 0 | 0 | 0 | 0 |
 | Stripe | OK | 717 | 0 | 0 | 0 |
-| Cloudflare | OK | 534 | 0 | 0 | 0 |
-| Databricks | OK | 684 | 0 | 0 | 0 |
+| Cloudflare | OK | 531 | 0 | 0 | 0 |
+| Databricks | OK | 683 | 0 | 0 | 0 |
 | Datadog | OK | 373 | 0 | 0 | 0 |
 | Twilio | OK | 111 | 0 | 0 | 0 |
 | Coinbase | OK | 211 | 0 | 0 | 0 |
